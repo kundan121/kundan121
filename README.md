@@ -5,10 +5,8 @@
 **Machine-learning engineer from Gurgaon. I build developer tools for AI coding agents, CI and trading research — mostly in Go and Python.**
 
 [![Website](https://img.shields.io/badge/kundansinghsorout.com-visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kundansinghsorout.com)
-<!-- LinkedIn and Medium badges: add once handles are known
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/REPLACE_ME)
-[![Medium](https://img.shields.io/badge/Medium-read-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@REPLACE_ME)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kundan-singh-sorout/)
+[![Medium](https://img.shields.io/badge/Medium-read-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@kundansinghsorout)
 
 </div>
 
