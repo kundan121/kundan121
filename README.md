@@ -23,6 +23,10 @@
 | **[lean-trading-skills](https://github.com/kundan121/lean-trading-skills)** | Agent skills for disciplined, pre-registered trading research | Python |
 | **[ragnite](https://github.com/kundan121/ragnite)** | A general-purpose agentic RAG starter any team can adapt | Python |
 
+### Merged into other projects
+
+Pull requests of mine that the maintainers accepted: [NVIDIA AICR](https://github.com/NVIDIA/aicr/pulls?q=is%3Apr+is%3Amerged+author%3Akundan121), [chroma](https://github.com/alecthomas/chroma/pulls?q=is%3Apr+is%3Amerged+author%3Akundan121), [sqlfluff](https://github.com/sqlfluff/sqlfluff/pulls?q=is%3Apr+is%3Amerged+author%3Akundan121), [commonmark](https://github.com/thephpleague/commonmark/pulls?q=is%3Apr+is%3Amerged+author%3Akundan121), [codex-lb](https://github.com/Soju06/codex-lb/pulls?q=is%3Apr+is%3Amerged+author%3Akundan121), [libvfio-user](https://github.com/nutanix/libvfio-user/pulls?q=is%3Apr+is%3Amerged+author%3Akundan121)
+
 ### 🧠 What I work with
 
 <p align="center">
